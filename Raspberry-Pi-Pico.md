@@ -1,6 +1,8 @@
 # Raspberry Pi Pico
 https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html#pico1
 
+<img width="1024" alt="pico_pinouts" src="https://github.com/user-attachments/assets/30c0b865-ea06-4f1b-8426-1b31d4346927" />
+
 - Pico board Datasheet
 https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-2-pico-datasheet.pdf
 
