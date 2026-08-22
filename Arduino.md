@@ -4,7 +4,7 @@ https://arduino.github.io/arduino-cli/latest/
 ### compile and upload
     arduino-cli compile --upload -v -b arduino:avr:uno U8g2Logo -p /dev/ttyACM2
 
-Note that `upload` command just uploads existent binary and does not compile even if code is updated. You can use `compile --upload` during development, instead.
+Note that `upload` command just uploads existent binary and does not compile even if code is updated. `compile --upload` is useful during development.
 
 ### install
 https://arduino.github.io/arduino-cli/latest/installation/
