@@ -1,5 +1,17 @@
 # arduino-cli
+https://arduino.github.io/arduino-cli/latest/
+
+### compile and upload
     arduino-cli compile -v --upload -b arduino:avr:uno U8g2Logo -p /dev/ttyACM2
+
+### install
+https://arduino.github.io/arduino-cli/latest/installation/
+
+Install and update:
+
+    curl': curl -fsSL https://raw.githubusercontent.com/arduino/arduino-cli/master/install.sh | BINDIR=~/bin sh
+
+
 
 Sketch build process
 --------------------
