@@ -39,4 +39,5 @@ https://documentation.espressif.com/esp32-c3-wroom-02_datasheet_en.html
 
 <img width="604" height="568" alt="ESP32C3_breakout" src="https://github.com/user-attachments/assets/46d51316-6c30-4394-8335-be4010dcc373" />
 
+<img width="1123" height="794" alt="ESP32C3_breakout" src="https://github.com/user-attachments/assets/b3edd271-2f9d-4c46-a1a8-2a6156279663" />
 
