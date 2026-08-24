@@ -29,7 +29,7 @@ esp32/hardware/esp32/3.3.11/variants/esp32c3/pins_arduino.h
 
 
 ### Serial
-Arduino `Serial` uses UART by default. Enabling 'USB CDC On Boot' option(`CDCOnBoot=cdc`) it uses USB CDC instead of UART.
+Arduino `Serial` is bound for UART by default. Enabling 'USB CDC On Boot' option(`CDCOnBoot=cdc`) it uses USB CDC instead of UART.
 
 ```
 $ arduino-cli compile -v --upload -b esp32:esp32:esp32c3:CDCOnBoot=cdc U8g2Test/ -p /dev/ttyACM2
@@ -42,27 +42,31 @@ Option:        USB CDC On Boot                                                  
 ...
 ```
 
-These macros are defined by default: `ARDUINO_USB_MODE=1` `ARDUINO_USB_CDC_ON_BOOT=0`
-
-To use both UART and USB CDC you can use `HWCDC` object to access USB CDC, not `USBCDC`.
+#### USB CDC and UART
+To use both UART and USB CDC at same time you can use `HWCDC` object to access USB CDC, not `USBCDC`(software based).
+You can always refer UART0 as `Serial0` and USB CDC as `HWCDCSerial` here.
 
 ```
-if !ARDUINO_USB_CDC_ON_BOOT
-HWCDC USBSerial;
+#if !ARDUINO_USB_CDC_ON_BOOT
+HWCDC HWCDCSerial;
 #endif
 
 void setup(void) {
-  Serial.begin(115200);
-  USBSerial.begin();
-}
-
+  Serial0.begin(115200);
+  HWCDCSerial.begin();
+} 
+  
 void loop(void) {
-  Serial.print(".");
-  USBSerial.print(".");
+  Serial0.print(".");
+  HWCDCSerial.print(".");
   delay(500);
 }
 ```
 
+These macros are defined for **esp32c3** by default. See `platform.txt` and `boards.txt`.
+
+    ARDUINO_USB_MODE=1
+    ARDUINO_USB_CDC_ON_BOOT=0
 
 
 ## ESP32-C3-WROOM-02
