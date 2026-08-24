@@ -24,7 +24,24 @@ static const uint8_t A3 = 3;
 static const uint8_t A4 = 4;
 static const uint8_t A5 = 5;
 ```
-esp32/hardware/esp32/3.3.11/variants/esp32c3/pins_arduino.h                         
+esp32/hardware/esp32/3.3.11/variants/esp32c3/pins_arduino.h
+
+### Serial
+Arduino `Serial` uses UART by default. Enabling 'USB CDC On Boot' option(`CDCOnBoot=cdc`) it uses USB CDC instead of UART.
+
+```
+$ arduino-cli compile -v --upload -b esp32:esp32:esp32c3:CDCOnBoot=cdc U8g2Test/ -p /dev/ttyACM2
+
+$ arduino-cli board details -b esp32:esp32:esp32c3
+...
+Option:        USB CDC On Boot                                                      CDCOnBoot
+               Disabled                                      ✔                      CDCOnBoot=default
+               Enabled                                                              CDCOnBoot=cdc
+...
+```
+
+To use both UART and USB CDC you can use `HWCDC` object to access USB CDC, not `USBCDC`.
+
 
 ## ESP32-C3-WROOM-02
 <img width="512" height="509" alt="image" src="https://github.com/user-attachments/assets/b078dbdb-79bf-44ab-ae4d-07e312ce4367" />
