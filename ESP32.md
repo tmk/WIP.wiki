@@ -47,23 +47,20 @@ These macros are defined by default: `ARDUINO_USB_MODE=1` `ARDUINO_USB_CDC_ON_BO
 To use both UART and USB CDC you can use `HWCDC` object to access USB CDC, not `USBCDC`.
 
 ```
-#ifdef ARDUINO_USB_MODE
-#   if !ARDUINO_USB_CDC_ON_BOOT
-HWCDC HWCDCSerial;
-#   endif
+if !ARDUINO_USB_CDC_ON_BOOT
+HWCDC USBSerial;
 #endif
 
 void setup(void) {
   Serial.begin(115200);
-  HWCDCSerial.begin();
+  USBSerial.begin();
 }
 
 void loop(void) {
   Serial.print(".");
-  HWCDCSerial.print(".");
-  sleep(1000);
+  USBSerial.print(".");
+  delay(500);
 }
-
 ```
 
 
