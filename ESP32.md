@@ -26,6 +26,8 @@ static const uint8_t A5 = 5;
 ```
 esp32/hardware/esp32/3.3.11/variants/esp32c3/pins_arduino.h
 
+
+
 ### Serial
 Arduino `Serial` uses UART by default. Enabling 'USB CDC On Boot' option(`CDCOnBoot=cdc`) it uses USB CDC instead of UART.
 
@@ -40,7 +42,30 @@ Option:        USB CDC On Boot                                                  
 ...
 ```
 
+These macros are defined by default: `ARDUINO_USB_MODE=1` `ARDUINO_USB_CDC_ON_BOOT=0`
+
 To use both UART and USB CDC you can use `HWCDC` object to access USB CDC, not `USBCDC`.
+
+```
+#ifdef ARDUINO_USB_MODE
+#   if !ARDUINO_USB_CDC_ON_BOOT
+HWCDC HWCDCSerial;
+#   endif
+#endif
+
+void setup(void) {
+  Serial.begin(115200);
+  HWCDCSerial.begin();
+}
+
+void loop(void) {
+  Serial.print(".");
+  HWCDCSerial.print(".");
+  sleep(1000);
+}
+
+```
+
 
 
 ## ESP32-C3-WROOM-02
