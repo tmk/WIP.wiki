@@ -14,7 +14,12 @@ https://pip-assets.raspberrypi.com/categories/814-rp2040/documents/RP-008279-DS-
 
 
 # one button bootselect
+## RP2040
 - https://blog.shapoco.net/2023/1017-raspico-longpush-button/
+
+## RP2350
+`DOUBLE_TAP` in `BOOT_FLAG1`
+- https://github.com/raspberrypi/pico-sdk/issues/2043
 
 # Debugprobe
 https://github.com/raspberrypi/debugprobe
