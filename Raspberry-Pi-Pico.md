@@ -12,6 +12,10 @@ https://pip-assets.raspberrypi.com/categories/814-rp2040/documents/RP-008371-DS-
 - Hardware Design
 https://pip-assets.raspberrypi.com/categories/814-rp2040/documents/RP-008279-DS-1-hardware-design-with-rp2040.pdf
 
+
+# one button bootselect
+- https://blog.shapoco.net/2023/1017-raspico-longpush-button/
+
 # Debugprobe
 https://github.com/raspberrypi/debugprobe
 
