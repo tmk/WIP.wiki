@@ -1,6 +1,6 @@
 # Arduino-based Projects
 ## Tiny Reflow Controller
-ATMega328P + MAX31856 + OLED(SSD1306_128x64_I2C)
+ATMega328P + MAX31856 + OLED(SSD1306_128x64_I2C), temp plotting
  
 - https://github.com/rocketscream/TinyReflowController
 
