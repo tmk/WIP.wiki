@@ -5,6 +5,7 @@ https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/hw-reference/index
 ## ESP32C3 arduino
 FQBN: esp32:esp32:esp32c3 (ESP32C3 Dev Module)
 
+### Pins
 ```
 static const uint8_t TX = 21;
 static const uint8_t RX = 20;
@@ -26,6 +27,9 @@ static const uint8_t A5 = 5;
 ```
 esp32/hardware/esp32/3.3.11/variants/esp32c3/pins_arduino.h
 
+#### Boot and Strapping pins
+Boot pin GPIO9 may has push switch.
+Strapping pin GPIO2 and GPIO8 can be pull-up'd on some boards.
 
 
 ### Serial
