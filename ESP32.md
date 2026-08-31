@@ -28,8 +28,8 @@ static const uint8_t A5 = 5;
 esp32/hardware/esp32/3.3.11/variants/esp32c3/pins_arduino.h
 
 #### Boot and Strapping pins
-Boot pin GPIO9 may has push switch.
-Strapping pin GPIO2 and GPIO8 can be pull-up'd on some boards.
+- Boot pin **GPIO9** may has push switch.
+- Strapping pin **GPIO2** and **GPIO8** can be pull-up'd on some boards.
 
 
 ### Serial
