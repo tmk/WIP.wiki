@@ -15,6 +15,10 @@ graph on LCD
 ATMega32u4 + SSD1306
 - https://github.com/ohararp/ReflowOven
 
+## Reflow-Oven-Controller
+MAX31855 + LCD 8x2
+- https://github.com/rocketscream/Reflow-Oven-Controller
+
 ## Reflowduino
 ATMega32U4 + Bluetooth(or ESP32) with Mobile App
 
