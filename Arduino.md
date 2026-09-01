@@ -41,3 +41,7 @@ https://arduino.github.io/arduino-cli/platform-specification/
 
 # Unofficial list of 3rd party boards support urls
 https://github.com/arduino/Arduino/wiki/Unofficial-list-of-3rd-party-boards-support-urls
+
+
+# Disabling Auto Reset on serial connection
+https://web.archive.org/web/20180420200953/http://playground.arduino.cc/Main/DisablingAutoResetOnSerialConnection
