@@ -33,7 +33,7 @@ esp32/hardware/esp32/3.3.11/variants/esp32c3/pins_arduino.h
 
 
 ### Serial
-Arduino `Serial` is bound for UART by default. Enabling 'USB CDC On Boot' option(`CDCOnBoot=cdc`) it uses USB CDC instead of UART.
+Arduino `Serial` is bound for UART by default. Enabling 'USB CDC On Boot' option(`CDCOnBoot=cdc`) makes `Serial` bound for USB CDC instead of UART.
 
 ```
 $ arduino-cli compile -v --upload -b esp32:esp32:esp32c3:CDCOnBoot=cdc U8g2Test/ -p /dev/ttyACM2
@@ -47,8 +47,7 @@ Option:        USB CDC On Boot                                                  
 ```
 
 #### USB CDC and UART
-To use both UART and USB CDC at same time you can use `HWCDC` object to access USB CDC, not `USBCDC`(software based).
-You can always refer UART0 as `Serial0` and USB CDC as `HWCDCSerial` here.
+With ESP32 with 'USB Serial/JTAG Controller', to use both UART and USB CDC at same time you can use `HWCDC` object to access USB CDC, not `USBCDC`(software based). You can always refer UART0 as `Serial0` and USB CDC as `HWCDCSerial` here.
 
 ```
 #if !ARDUINO_USB_CDC_ON_BOOT
