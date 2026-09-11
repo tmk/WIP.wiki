@@ -23,3 +23,57 @@ MAX31855 + LCD 8x2
 ATMega32U4 + Bluetooth(or ESP32) with Mobile App
 
 - https://github.com/botletics/Reflowduino
+
+
+# Solder Paste
+## ChipQuik SMD291AX/TS391AX(Sn63/Pb37)                                                         
+https://www.chipquik.com/datasheets/SMD291AX50T3.pdf                                         
+```
+  Temperature (Degree Celcius)                                                                 
+      |                                                                                        
+  235-|                                         x x x                                          
+      |                                       x   |   x                                        
+  183-|                                     x     |     x                                      
+      |                                   x |     |     | x                                    
+      |                                 x   |     |     |   x                                  
+  150-|                               x     |     |     |    x                                 
+      |                       x x x x |     |     |     |     x                                
+  100-|               x x x x         |     |     |     |      x                               
+      |             x |               |     |     |     |      x                               
+      |           x   |               |     |     |     |       x                              
+      |         x     |               | 30s | 60s | 30s |       x                              
+      |       x       |               |     |     |     |        x                             
+      |     x         |               |           |              x                             
+      |   x   2.5C/s  |    0.55C/s    |  0.94C/s  |  -1.7C/s                                   
+  25 -| x             |               |           |                                            
+      |      30s      |      90s      |           |                                            
+      |     Preheat   |     Soaking   |   Reflow  |    Cool                                    
+   0  |_ _ _ _ _ _ _ _|_ _ _ _ _ _ _ _|_ _ _ _ _ _|_ _ _ _ _ _ _ _ _ _ _                       
+                                                                 Time (Seconds)  
+```
+
+
+##  ChipQuik SMD291NSL/TS391SNL(Sn96.5/Ag3.0/Cu0.5)                                              
+https://www.chipquik.com/datasheets/SMD291SNL50T3.pdf
+```                                    
+  Temperature (Degree Celcius)                                                                 
+  249-|                                         x x x                                          
+      |                                       x   |   x                                        
+  217-|                                     x     |     x                                      
+      |                                   x |     |     | x                                    
+      |                                 x   |     |     |   x                                  
+  175-|                               x     |     |     |    x                                 
+      |                       x x x x |     |     |     |     x                                
+  150-|               x x x x         |     |     |     |      x
+      |             x |               |     |     |     |      x
+      |           x   |               |     |     |     |       x
+      |         x     |               | 30s | 30s | 30s |       x
+      |       x       |               |     |     |     |        x
+      |     x         |               |           |              x
+      |   x   1.4C/s  |    0.28C/s    |  1.25C/s  |  -1.1C/s
+  25 -| x             |               |           |
+      |      90s      |      90s      |           |
+      |     Preheat   |     Soaking   |   Reflow  |    Cool
+   0  |_ _ _ _ _ _ _ _|_ _ _ _ _ _ _ _|_ _ _ _ _ _|_ _ _ _ _ _ _ _ _ _ _
+                                                                 Time (Seconds)
+```
