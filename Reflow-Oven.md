@@ -4,6 +4,10 @@ ATMega328P + MAX31856 + OLED(SSD1306_128x64_I2C), temp plotting
  
 - https://github.com/rocketscream/TinyReflowController
 
+## Smallish Reflow Controller
+based on TinyReflowController. This seems to have a better temperature control.
+
+- https://github.com/clytle374/Smallish-Reflow-Controller
 
 ## reflowOvenController
 graph on LCD
