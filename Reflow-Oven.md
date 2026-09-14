@@ -81,3 +81,8 @@ https://www.chipquik.com/datasheets/SMD291SNL50T3.pdf
    0  |_ _ _ _ _ _ _ _|_ _ _ _ _ _ _ _|_ _ _ _ _ _|_ _ _ _ _ _ _ _ _ _ _
                                                                  Time (Seconds)
 ```
+
+## Kester
+- https://www.kester.com/DesktopModules/Bring2mind/DMX/API/Entries/Download?Command=Core_Download&EntryId=61938&language=en-US&PortalId=0&TabId=96
+- https://www.kester.com/DesktopModules/Bring2mind/DMX/API/Entries/Download?Command=Core_Download&EntryId=61924&language=en-US&PortalId=0&TabId=96
+- https://www.kester.com/DesktopModules/Bring2mind/DMX/API/Entries/Download?Command=Core_Download&EntryId=61932&language=en-US&PortalId=0&TabId=96
