@@ -28,6 +28,9 @@ ATMega32U4 + Bluetooth(or ESP32) with Mobile App
 
 - https://github.com/botletics/Reflowduino
 
+## ReflowMaster 
+- https://github.com/UnexpectedMaker/ReflowMaster
+
 
 # Solder Paste
 ## ChipQuik SMD291AX/TS391AX(Sn63/Pb37)                                                         
