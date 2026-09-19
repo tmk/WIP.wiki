@@ -66,6 +66,25 @@ void loop(void) {
 }
 ```
 
+These macros prints on both UART and USB CDC.
+```
+#ifdef ARDUINO_USB_MODE                                                                         
+#if !ARDUINO_USB_CDC_ON_BOOT                                                                    
+HWCDC HWCDCSerial;                                                                              
+#endif                                                                                          
+#define serial_begin(baud)     do { Serial0.begin(baud);    HWCDCSerial.begin(); HWCDCSerial.setTxTimeoutMs(0); } while (0)
+#define serial_print(...)      do { Serial0.print(__VA_ARGS__);   HWCDCSerial.print(__VA_ARGS__);   } while (0)                                                                               
+#define serial_println(...)    do { Serial0.println(__VA_ARGS__); HWCDCSerial.println(__VA_ARGS__); } while (0)                                                                               
+#define serial_printf(...)     do { Serial0.printf(__VA_ARGS__);  HWCDCSerial.printf(__VA_ARGS__);  } while (0)                                                                               
+#define serial_flush()         do { Serial0.flush();  HWCDCSerial.flush();  } while (0)         
+#else                                                                                           
+#define serial_print(...)      Serial.print(__VA_ARGS__)                                        
+#define serial_println(...)    Serial.println(__VA_ARGS__)                                      
+#define serial_printf(...)     Serial.printf(__VA_ARGS__)                                       
+#define serial_flush()         Serial.flush()                                                   
+#endif
+```
+
 These macros are defined for **esp32c3** by default. See `platform.txt` and `boards.txt`.
 
     ARDUINO_USB_MODE=1
