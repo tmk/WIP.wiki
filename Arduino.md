@@ -13,6 +13,11 @@ Install and update:
 
     curl': curl -fsSL https://raw.githubusercontent.com/arduino/arduino-cli/master/install.sh | BINDIR=~/bin sh
 
+### board details
+displays board info including build options.
+
+    arduino-cli board details -b esp32:esp32:esp32
+
 
 
 Sketch build process
