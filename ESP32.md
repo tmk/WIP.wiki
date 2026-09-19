@@ -72,6 +72,14 @@ These macros are defined for **esp32c3** by default. See `platform.txt` and `boa
     ARDUINO_USB_CDC_ON_BOOT=0
 
 
+### Erase flash
+build option to erase all flash before sketch upload. `--board-options "EraseFlash=all"`
+
+    arduino-cli -v -b esp32:esp32:esp32c3 compile . --upload -p /dev/ttyACM0 --board-options "EraseFlash=all"
+
+
+
+
 ## ESP32-C3-WROOM-02
 <img width="512" height="509" alt="image" src="https://github.com/user-attachments/assets/b078dbdb-79bf-44ab-ae4d-07e312ce4367" />
 
