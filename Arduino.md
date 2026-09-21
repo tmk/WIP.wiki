@@ -20,6 +20,11 @@ displays board info including build options.
 
 
 
+# sketch.yaml
+
+　　　　arduino-cli sketch update-config .
+
+
 Sketch build process
 --------------------
 https://arduino.github.io/arduino-cli/sketch-build-process/
