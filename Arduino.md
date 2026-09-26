@@ -21,6 +21,7 @@ displays board info including build options.
 
 
 # sketch.yaml
+https://arduino.github.io/arduino-cli/1.3/sketch-project-file/
 
 　　　　arduino-cli sketch update-config .
 
