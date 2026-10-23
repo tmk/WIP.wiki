@@ -113,3 +113,29 @@ https://documentation.espressif.com/esp32-c3-wroom-02_datasheet_en.html
 
 ## ESP32 downloader
 ![](https://i.imgur.com/sNQqe7s.png)
+
+
+
+
+
+
+# ESP32 USB mode
+platform.txt
+
+## ARDUINO_USB_MODE={build.usb_mode}
+- ESP32S3
+- ESP32P4
+
+## ARDUINO_USB_MODE=0
+- ESP32S2
+
+## ARDUINO_USB_MODE=1
+- ESP32C3
+- ESP32C5
+- ESP32C6
+- ESP32C61
+- ESP32H2
+
+## ARDUINO_USB_MODE is not defined
+- ESP32
+- ESP32C2
