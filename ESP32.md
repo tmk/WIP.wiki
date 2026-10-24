@@ -122,7 +122,7 @@ https://documentation.espressif.com/esp32-c3-wroom-02_datasheet_en.html
 # ESP32 USB mode
 platform.txt
 
-## ARDUINO_USB_MODE=0/1({build.usb_mode})
+## ARDUINO_USB_MODE=0/1(specified with {build.usb_mode})
 both USB-OTG and Hardware CDC and JTAG
 
 - ESP32S3
