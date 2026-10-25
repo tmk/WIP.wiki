@@ -110,6 +110,7 @@ https://documentation.espressif.com/esp32-c3-wroom-02_datasheet_en.html
 
 <img width="604" height="568" alt="ESP32C3_breakout" src="https://github.com/user-attachments/assets/46d51316-6c30-4394-8335-be4010dcc373" />
 
+Note that pulldown resistor R3 10kOhm is not needed for ESP32C3 and  should be removed. 
 
 ## ESP32 downloader
 ![](https://i.imgur.com/sNQqe7s.png)
