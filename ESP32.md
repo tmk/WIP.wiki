@@ -114,6 +114,12 @@ https://documentation.espressif.com/esp32-c3-wroom-02_datasheet_en.html
 ## ESP32 downloader
 ![](https://i.imgur.com/sNQqe7s.png)
 
+### Capacitor on BOOT pin
+2026-08-23
+ESP32-C3 GPIO9/BOOT is used as I2C SCL pin in Arduino. In previous revision(2024-03) C4 0.1uF wired with BOOT switch prevents I2C signal. Found that U8g2 example did not work with the capacitor on ESP32C3. Removing C4 solved the problem.
+
+Espressif ESP-Prog uses 1nF capacitor and 22K registor with switches. That small capacitor seems to work.
+https://docs.espressif.com/projects/esp-iot-solution/en/latest/hw-reference/ESP-Prog_guide.html
 
 
 
